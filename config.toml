@@ -44,11 +44,6 @@ ignoreFiles = ["\\.Rmd$", "\\.Rmarkdown$", "_files$", "_cache$"]
     url = "/sobre-yo/"
     description = "Sobre yo"
     weight = 3
-[[menu.main]]
-    name = "Anti-CV"
-    url = "/anti-cv"
-    description = "Mi Anti CV"
-    weight = 4
 
 [privacy]
   [privacy.disqus]
