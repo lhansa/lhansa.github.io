@@ -18,7 +18,7 @@ En cierto modo debería decir que yo no vendía el humo: solo lo creaba.
 
 Te confieso una cosa: tardé años en darme cuenta de que no tenía sentido seguir por ahí. 
 
-A día de hoy ayudo a que otras persones tomen decisiones sobre sus negocios basadas en datos. 
+A día de hoy ayudo a que otras personas tomen decisiones sobre sus negocios basadas en datos. 
 
 Es más, **ayudo que a entiendan si pueden tomar decisiones basadas en datos o si lo tienen que hacer a dedo** (sí, no pongas caras raras, todos tomamos decisiones al tuntún).
 
